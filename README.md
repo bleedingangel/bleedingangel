@@ -1,6 +1,5 @@
 <div align="center">
- <img src="https://i.postimg.cc/3RFzCLDm/Tumblr-l-210687451265982.pngf" width="450"> <br>
-<img src="https://i.pinimg.com/736x/68/62/40/686240cd3a44bd61b82f2117fa8ea292.jpg" width="450">
+<img src="https://files.catbox.moe/af8myk.jpg" width="450">
 
 
   
